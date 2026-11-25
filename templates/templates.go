@@ -58,16 +58,16 @@ func HumanDuration(d time.Duration) string {
 	seconds := d / time.Second
 
 	if days > 0 {
-		return fmt.Sprintf("%dj %dh %dm", days, hours, minutes)
+		return fmt.Sprintf("%dj %dh %d min", days, hours, minutes)
 	}
 
 	if hours > 0 {
-		return fmt.Sprintf("%dh %dm", hours, minutes)
+		return fmt.Sprintf("%dh %d min", hours, minutes)
 	}
 
 	if minutes > 0 {
-		return fmt.Sprintf("%dm %ds", minutes, seconds)
+		return fmt.Sprintf("%d min %2d sec", minutes, seconds)
 	}
 
-	return fmt.Sprintf("%ds", seconds)
+	return fmt.Sprintf("%d sec", seconds)
 }
