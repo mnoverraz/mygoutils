@@ -3,7 +3,7 @@ module github.com/mnoverraz/mygoutils/files
 go 1.26.1
 
 require (
-	github.com/mnoverraz/mygoutils/system v0.0.0-20260420133925-5385c2c2b0ec
+	github.com/mnoverraz/mygoutils/system v0.1.0
 	github.com/schollz/progressbar/v3 v3.19.0
 )
 
