@@ -1,9 +1,18 @@
 # Changelog
+## [templates/v0.3.2] - 2026-12-04
+
+### ⚙️ Miscellaneous Tasks
+
+- Update go dependencies in lib
 ## [templates/v0.3.1] - 2026-11-26
 
 ### 🐛 Bug Fixes
 
 - Time is more decarativ
+
+### ⚙️ Miscellaneous Tasks
+
+- Bump version (changelog) of templates to 0.3.1
 ## [templates/v0.3.0] - 2026-10-05
 
 ### 🚀 Features
